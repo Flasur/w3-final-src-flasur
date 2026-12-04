@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@fontsource/permanent-marker";
+@plugin "daisyui";
+
+
+@plugin "daisyui" {
+  themes: lofi --default , synthwave;
+}
+
+
+@theme {
+  --font-sans: 'Permanent Marker', sans-serif;
+}
+
