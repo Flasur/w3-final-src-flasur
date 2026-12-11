@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "@fontsource/permanent-marker";
+@import "lucide-static/font/lucide.css";
 @plugin "daisyui";
 
 
