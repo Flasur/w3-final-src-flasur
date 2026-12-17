@@ -7,6 +7,8 @@ const interrupteur = document.querySelector(".theme-controller")
 
 gsapAnimations()
 
+musique.volume = 0.1
+
 function basculerSon() {
   if (musique.paused) {
     musique.play()
