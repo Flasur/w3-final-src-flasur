@@ -1,5 +1,6 @@
 import './style.css'
 import { gsapAnimations } from "./gsap.js"
+import "./contact.js"
 
 const btnLecture = document.querySelector("#btn-lecture")
 const musique = document.querySelector("#musique")
