@@ -3,11 +3,11 @@
 @import "lucide-static/font/lucide.css";
 
 @plugin "daisyui" {
-  themes: lofi --default , synthwave;
+  themes:
+    lofi --default,
+    synthwave;
 }
-
 
 @theme {
-  --font-sans: 'Permanent Marker', sans-serif;
+  --font-sans: "Permanent Marker", sans-serif;
 }
-

@@ -8,7 +8,7 @@
   </head>
   <body class="min-h-screen flex flex-col">
     <header>
-      <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar bg-base-200 shadow-sm">
         <div class="navbar-start">
           <img
             class="w-auto h-[70px] object-cover"
@@ -58,7 +58,137 @@
       </div>
 
     </header>
-    <main class="flex-1"></main>
+    <main class="flex-1">
+      <section class="flex min-h-[70vh] items-center justify-center px-6 py-16">
+        <article class="card carte-concept relative w-full max-w-5xl overflow-hidden border border-primary/50 bg-base-200">
+          <div class="card-body items-center px-8 py-16 text-center md:px-16 md:py-20">
+            <div class="badge badge-primary badge-outline mb-4">Univers du jeu</div>
+            <h1 class="card-title justify-center text-5xl md:text-6xl">Concept</h1>
+            <p class="mt-6 max-w-3xl text-lg leading-relaxed md:text-2xl">
+              « Jeu de parcours dans lequel un maître des tours punit des criminels condamnés à mort. »
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="niveaux" class="h-[300vh]">
+        <div id="niveaux-sticky" class="sticky top-0 h-screen overflow-hidden">
+          <div class="relative flex h-full flex-col items-center justify-center gap-8">
+            <img
+              class="absolute inset-0 h-full w-full object-cover"
+              src="./src/assets/images/personnage.webp"
+              alt=""
+            >
+            <div class="absolute inset-0 bg-neutral/10"></div>
+            <div class="relative z-10 flex w-full flex-col items-center gap-8">
+            <div class="relative flex w-4/5 justify-between">
+              <div class="absolute top-7 h-2 w-full rounded-full bg-base-300"></div>
+              <div id="progression-niveaux" class="absolute top-7 h-2 w-0 rounded-full bg-primary"></div>
+              <span class="station-niveau z-10 h-14 w-14 rounded-full border-4 border-primary bg-base-100"></span>
+              <span class="station-niveau z-10 h-14 w-14 rounded-full border-4 border-neutral bg-base-100"></span>
+              <span class="station-niveau z-10 h-14 w-14 rounded-full border-4 border-secondary bg-base-100"></span>
+            </div>
+            <div class="flex w-4/5 justify-between text-xl font-bold md:text-3xl text-white">
+              <span>Niveau 1</span>
+              <span>Niveau 2</span>
+              <span>Niveau 3</span>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-controles" class="px-6 py-16">
+        <h1 class="mb-8 text-center text-4xl font-bold">Contrôles</h1>
+        <div class="mx-auto grid max-w-3xl gap-6">
+          <article class="carte-controle card bg-base-200">
+            <div class="card-body flex-row items-center gap-6">
+              <div class="grid grid-cols-3 gap-2">
+                <kbd class="kbd invisible">W</kbd>
+                <kbd class="kbd kbd-lg">W</kbd>
+                <kbd class="kbd invisible">W</kbd>
+                <kbd class="kbd kbd-lg">A</kbd>
+                <kbd class="kbd kbd-lg">S</kbd>
+                <kbd class="kbd kbd-lg">D</kbd>
+              </div>
+              <p class="text-lg">W, A, S et D permettent de déplacer le personnage.</p>
+            </div>
+          </article>
+
+          <article class="carte-controle card bg-base-200">
+            <div class="card-body flex-row items-center gap-6">
+              <kbd class="kbd kbd-lg min-w-24">Espace</kbd>
+              <p class="text-lg">La barre espace permet de sauter.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="images-niveaux" class="flex min-h-screen items-center justify-center p-6">
+      <div id="galerie" class="grid grid-cols-1 gap-4 md:grid-cols-2">
+  <a
+    href="./captures/vuehaut2.webp"
+    data-pswp-width="1919"
+    data-pswp-height="1079"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/vuehaut2-mini.webp"
+      alt="Le fjord au pied des falaises"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  <a
+    href="./captures/vuehaut3.webp"
+    data-pswp-width="1919"
+    data-pswp-height="1079"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/vuehaut3-mini.webp"
+      alt="Le canyon rouge au coucher du soleil"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  <a
+    href="./captures/vuemoyen1.webp"
+    data-pswp-width="1919"
+    data-pswp-height="1079"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/vuemoyen1-mini.webp"
+      alt="Les collines du nord"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  <a
+    href="./captures/vueportail.webp"
+    data-pswp-width="1919"
+    data-pswp-height="1079"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/vueportail-mini.webp"
+      alt="Les sommets enneigés"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  
+
+  
+    
+</div>
+      </section>
+    </main>
     <footer class="mt-auto bg-base-300 text-center p-4">
 
   

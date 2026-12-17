@@ -50,33 +50,39 @@
               />
             </svg>
           </label>
-          <button id="btn-lecture" class="btn-neutral w-15 h-10 text-4xl" type="button" aria-label="Activer le son">
-          <span class="icon-volume-x"></span>
-        </button>
-         <audio id="musique" src="./src/assets/audio/musique.mp3" loop></audio>
+          <button
+            id="btn-lecture"
+            class="btn-neutral w-15 h-10 text-4xl"
+            type="button"
+            aria-label="Activer le son"
+          >
+            <span class="icon-volume-x"></span>
+          </button>
+          <audio id="musique" src="./src/assets/audio/musique.mp3" loop></audio>
         </div>
       </div>
-
     </header>
     <main class="flex-1">
       <section class="relative min-h-[70vh] overflow-hidden">
         <video
           class="absolute inset-0 h-full w-full object-cover"
           src="./src/assets/videos/videojeu.mp4"
-        
           autoplay
           muted
           loop
           playsinline
-          
         ></video>
 
         <div class="absolute inset-0 bg-neutral/50"></div>
 
-        <div class="relative z-10 flex min-h-[70vh] items-center justify-center p-6">
+        <div
+          class="relative z-10 flex min-h-[70vh] items-center justify-center p-6"
+        >
           <div class="mockup-window carte-entree w-full max-w-3xl bg-base-100">
             <div class="px-6 py-10 text-center md:px-10">
-              <h1 class="text-3xl md:text-4xl">Prisonier des tours , ne tombe pas!</h1>
+              <h1 class="text-3xl md:text-4xl">
+                Prisonier des tours , ne tombe pas!
+              </h1>
               <a
                 id="bouton-jouer"
                 class="btn btn-primary mt-4 h-auto px-5 py-2 text-xl transition-all duration-200 hover:scale-105 hover:bg-purple-600 hover:text-white"
@@ -84,8 +90,16 @@
               >
                 Jouer
               </a>
-              <audio id="son-survol" src="./src/assets/audio/mouse-hover.mp3" preload="auto"></audio>
-              <audio id="son-clic" src="./src/assets/audio/mouse-click.wav" preload="auto"></audio>
+              <audio
+                id="son-survol"
+                src="./src/assets/audio/mouse-hover.mp3"
+                preload="auto"
+              ></audio>
+              <audio
+                id="son-clic"
+                src="./src/assets/audio/mouse-click.wav"
+                preload="auto"
+              ></audio>
             </div>
           </div>
         </div>
@@ -107,7 +121,9 @@
             <div class="card-body items-center text-center gap-4">
               <h2 class="card-title text-3xl">Date de lancement</h2>
               <div class="card-actions mt-4 flex-wrap justify-center">
-                <span class="badge badge-primary badge-lg">10 Décembre 2026</span>
+                <span class="badge badge-primary badge-lg"
+                  >10 Décembre 2026</span
+                >
               </div>
             </div>
           </article>
@@ -115,13 +131,9 @@
       </section>
     </main>
     <footer class="mt-auto bg-base-300 text-center p-4">
-
-  
       <div>Projet étudiant réalisé par Colin Dubé.</div>
       <div>Techniques d'intégration multimédia, Collège Montmorency.</div>
       <div>Non affilié aux titulaires des droits.</div>
-
-
     </footer>
 
     <script type="module" src="/src/main.js"></script>

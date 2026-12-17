@@ -50,49 +50,61 @@
               />
             </svg>
           </label>
-          <button id="btn-lecture" class="btn-neutral w-15 h-10 text-4xl" type="button" aria-label="Activer le son">
-          <span class="icon-volume-x"></span>
-        </button>
-         <audio id="musique" src="./src/assets/audio/musique.mp3" loop></audio>
+          <button
+            id="btn-lecture"
+            class="btn-neutral w-15 h-10 text-4xl"
+            type="button"
+            aria-label="Activer le son"
+          >
+            <span class="icon-volume-x"></span>
+          </button>
+          <audio id="musique" src="./src/assets/audio/musique.mp3" loop></audio>
         </div>
       </div>
-
     </header>
     <main class="flex-1 flex items-center justify-center p-6">
+      <form id="formulaire-contact" class="flex w-full max-w-xl flex-col gap-4">
+        <label class="floating-label">
+          <span>Courriel</span>
+          <input
+            type="email"
+            name="courriel"
+            placeholder="Courriel"
+            class="input w-full"
+            required
+          />
+        </label>
 
+        <label class="floating-label">
+          <span>Sujet</span>
+          <input
+            type="text"
+            name="sujet"
+            placeholder="Sujet"
+            class="input w-full"
+            required
+          />
+        </label>
 
-        <form id="formulaire-contact" class="flex w-full max-w-xl flex-col gap-4">
+        <label class="floating-label">
+          <span>Message</span>
+          <textarea
+            name="message"
+            placeholder="Message"
+            class="textarea w-full"
+            required
+          ></textarea>
+        </label>
 
-  <label class="floating-label">
-    <span>Courriel</span>
-    <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
-  </label>
+        <button type="submit" class="btn btn-primary">Envoyer</button>
 
-  <label class="floating-label">
-    <span>Sujet</span>
-    <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
-  </label>
-
-  <label class="floating-label">
-    <span>Message</span>
-    <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
-  </label>
-
-  <button type="submit" class="btn btn-primary">Envoyer</button>
-
-  <div id="retour-envoi" role="alert"></div>
-</form>
-
-
+        <div id="retour-envoi" role="alert"></div>
+      </form>
     </main>
     <footer class="mt-auto bg-base-300 text-center p-4">
-
-  
       <div>Projet étudiant réalisé par Colin Dubé.</div>
       <div>Techniques d'intégration multimédia, Collège Montmorency.</div>
       <div>Non affilié aux titulaires des droits.</div>
-
-
     </footer>
 
     <script type="module" src="/src/main.js"></script>
