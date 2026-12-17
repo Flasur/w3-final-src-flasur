@@ -1,8 +1,6 @@
 @import "tailwindcss";
 @import "@fontsource/permanent-marker";
 @import "lucide-static/font/lucide.css";
-@plugin "daisyui";
-
 
 @plugin "daisyui" {
   themes: lofi --default , synthwave;

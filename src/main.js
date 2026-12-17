@@ -4,6 +4,10 @@ import { gsapAnimations } from "./gsap.js"
 const btnLecture = document.querySelector("#btn-lecture")
 const musique = document.querySelector("#musique")
 const interrupteur = document.querySelector(".theme-controller")
+const boutonJouer = document.querySelector("#bouton-jouer")
+const sonSurvol = document.querySelector("#son-survol")
+const sonClic = document.querySelector("#son-clic")
+const themeSauvegarde = localStorage.getItem("interrupteur")
 
 gsapAnimations()
 
@@ -21,15 +25,41 @@ function basculerSon() {
 
 btnLecture.addEventListener("click", basculerSon)
 
+sonSurvol.volume = 1
+boutonJouer.addEventListener("pointerenter", () => {
+  sonSurvol.currentTime = 0
+  sonSurvol.play().catch(() => {})
+})
+sonClic.volume = 0.6
+boutonJouer.addEventListener("click", (event) => {
+  event.preventDefault()
+  sonClic.currentTime = 0
+  sonClic.addEventListener("ended", () => {
+    window.location.href = boutonJouer.href
+  }, { once: true })
+  sonClic.play().catch(() => {
+    window.location.href = boutonJouer.href
+  })
+})
+
+
+if (themeSauvegarde === "lofi") {
+  interrupteur.checked = true
+  document.documentElement.setAttribute("data-theme", "lofi")
+} else {
+  interrupteur.checked = false
+  document.documentElement.setAttribute("data-theme", "synthwave")
+}
 
 interrupteur.addEventListener("change", () => {
   if (interrupteur.checked) {
-    localStorage.setItem('interrupteur', 'lofi')
+    document.documentElement.setAttribute("data-theme", "lofi")
+    localStorage.setItem("interrupteur", "lofi")
   } else {
-    localStorage.setItem('interrupteur', 'synthwave')
+    document.documentElement.setAttribute("data-theme", "synthwave")
+    localStorage.setItem("interrupteur", "synthwave")
   }
 })
 
-if (localStorage.getItem('interrupteur') === 'lofi') {
-  interrupteur.checked = true
-} 
+
+
